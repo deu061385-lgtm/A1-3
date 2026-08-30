@@ -2,7 +2,7 @@
 
 목적, 남는 시간, 장소만 고르면 AI가 오늘 할 운동 루틴을 세트·횟수까지 짜주는 웹 서비스입니다.
 
-- 배포 URL: (배포 후 작성 예정)
+- 배포 URL: https://jal-meokgo-gamnida.vercel.app
 - 서비스 기획서: `docs/서비스기획서.md`
 
 ## 1. 서비스 소개
@@ -17,7 +17,7 @@ AI가 오늘 바로 할 수 있는 루틴을 운동명 + 세트/횟수 + 팁 형
 |------|------|
 | 프론트엔드 | HTML / CSS / JavaScript (바닐라, 프레임워크 미사용) |
 | 백엔드 | Python (Vercel Serverless Functions) |
-| AI API | Google Gemini API (`gemini-2.5-flash`) |
+| AI API | Google Gemini API (`gemini-3.6-flash`) |
 | 배포 | Vercel + GitHub 연동 |
 
 ## 3. 프로젝트 구조
