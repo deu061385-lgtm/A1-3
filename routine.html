@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>루틴 추천 · 잘먹고갑니다~(근육)</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="index.html" class="brand">잘먹고갑니다<span>~(근육)</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="메뉴 열기">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">메인</a></li>
+      <li><a href="routine.html" class="active">루틴 추천</a></li>
+      <li><a href="guide.html">운동 가이드</a></li>
+      <li><a href="contact.html">문의하기</a></li>
+    </ul>
+  </nav>
+</header>
+<div class="tape"></div>
+
+<main>
+  <section class="section" style="padding-top:48px;">
+    <div class="wrap">
+      <span class="eyebrow">STEP 1 · 조건 입력</span>
+      <h2 class="section-title">오늘의 루틴, 지금 짜드릴게요</h2>
+      <p class="section-sub">아래 조건을 선택하고 버튼을 누르면 AI가 루틴을 생성합니다.</p>
+
+      <form id="routineForm" class="form-card" novalidate>
+        <div class="field">
+          <label for="goal">운동 목적 <span aria-hidden="true">*</span></label>
+          <select id="goal" name="goal" required>
+            <option value="">선택해주세요</option>
+            <option value="다이어트">다이어트 (체지방 감량)</option>
+            <option value="근력">근력 (근비대·중량 증가)</option>
+            <option value="체력">체력 (지구력·컨디셔닝)</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="duration">운동 가능 시간 <span aria-hidden="true">*</span></label>
+          <select id="duration" name="duration" required>
+            <option value="">선택해주세요</option>
+            <option value="30분">30분</option>
+            <option value="1시간">1시간</option>
+            <option value="1시간 30분">1시간 30분</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="place">운동 장소 <span aria-hidden="true">*</span></label>
+          <select id="place" name="place" required>
+            <option value="">선택해주세요</option>
+            <option value="헬스장">헬스장 (기구 사용 가능)</option>
+            <option value="홈트">홈트 (맨몸/최소 장비)</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label>운동 부위 <span style="font-weight:400;color:var(--muted);">(선택, 미선택 시 전신)</span></label>
+          <div class="chip-group" id="partChips">
+            <label class="chip"><input type="checkbox" name="part" value="전신"><span>전신</span></label>
+            <label class="chip"><input type="checkbox" name="part" value="상체"><span>상체</span></label>
+            <label class="chip"><input type="checkbox" name="part" value="하체"><span>하체</span></label>
+            <label class="chip"><input type="checkbox" name="part" value="코어"><span>코어</span></label>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary" id="submitBtn">루틴 생성하기</button>
+
+        <div class="result-area" id="resultArea" aria-live="polite"></div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>잘먹고갑니다~(근육)</span>
+    <span>AI 웹서비스 미션 제출용 프로젝트</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/routine.js"></script>
+</body>
+</html>
